@@ -1,0 +1,25 @@
+{
+  "$type": "kicker",
+  "center": {
+    "x": -118.56514739990234,
+    "y": 781.6219482421875
+  },
+  "timer_enabled": false,
+  "timer_interval": 100,
+  "ui_locked": true,
+  "ui_visible": true,
+  "legacy_layer": 1,
+  "named_layer": "Main",
+  "part_group": "Main",
+  "enabled": true,
+  "fall_through": false,
+  "hit_accuracy": 0.699999988079071,
+  "hit_height": 40.0,
+  "orientation": 0.0,
+  "scatter": 0.0,
+  "legacy_mode": true,
+  "material": "Default",
+  "radius": 26.0,
+  "surface": "",
+  "type": 2
+}
