@@ -34,14 +34,6 @@ Tips:
 - `table/table.json` and `table/script.vbs` are shared by everyone, so they are where merge conflicts happen. Keep pull requests small and merge `main` into your branch often.
 - Two people should not edit the same image or sound at the same time. Git cannot merge binary files.
 
-## Releases
-
-1. In a pull request, bump the table version in VPX (Table Info), and add an entry to `CHANGELOG.md`.
-2. After it is merged, tag `main` with the version, e.g. `v1.8`, and push the tag.
-3. The `release` workflow builds `VPW Basic Example Table v1.8.vpz` and publishes a GitHub release.
-4. The release manager builds the `.vpx` locally and attaches it to the release:
-   `VPinballX -Convert "table" "VPW Basic Example Table v1.8.vpx"`
-
 ## Not in this repo
 
 ROMs, `.ini` settings files and built `.vpx`/`.vpz` files are never committed (see `.gitignore`).
