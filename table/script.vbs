@@ -72,7 +72,7 @@ Const BallSize = 50				 'Ball diameter in VPX units; must be 50
 Const BallMass = 1				  'Ball mass must be 1
 Const tnob = 5					  'Total number of balls the table can hold
 Const lob = 0					   'Locked balls
-Const cGameName = "Haunted Mansion"		 'The unique alphanumeric name for this table
+Const cGameName = "example"		 'The unique alphanumeric name for this table
 
 Const VolumeDial = 0.8           	' Overall Mechanical sound effect volume. Recommended values should be no greater than 1.
 Const BallRollVolume = 0.5   	' Level of ball rolling volume. Value between 0 and 1
