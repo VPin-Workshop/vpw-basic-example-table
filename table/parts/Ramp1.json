@@ -49,6 +49,19 @@
     },
     {
       "center": {
+        "x": 79.48178100585938,
+        "y": 856.3790893554688
+      },
+      "ui_locked": false,
+      "ui_visible": true,
+      "position_z": 0.0,
+      "smooth": true,
+      "slingshot": false,
+      "auto_texture": true,
+      "texture_coordinate": 0.0
+    },
+    {
+      "center": {
         "x": 78.23097229003906,
         "y": 757.2174682617188
       },
@@ -64,6 +77,19 @@
       "center": {
         "x": 97.3102798461914,
         "y": 674.0965576171875
+      },
+      "ui_locked": false,
+      "ui_visible": true,
+      "position_z": 0.0,
+      "smooth": true,
+      "slingshot": false,
+      "auto_texture": true,
+      "texture_coordinate": 0.0
+    },
+    {
+      "center": {
+        "x": 127.89328002929688,
+        "y": 627.965576171875
       },
       "ui_locked": false,
       "ui_visible": true,
