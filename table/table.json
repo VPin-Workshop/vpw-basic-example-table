@@ -81,7 +81,7 @@
   "image_backdrop_night_day": false,
   "image_color_grade": "ColorGradeLUT256x16_ConSat",
   "ball_image": "ball_HDR",
-  "ball_spherical_mapping": true,
+  "ball_spherical_mapping": false,
   "ball_image_decal": "Scratches",
   "env_image": "environment",
   "image": "Playfield",
@@ -183,8 +183,8 @@
   "blurb": "",
   "description": "# Basic VPW Example Table\r\nThis table is meant to be a starting point. It implements VPW physics and Fleep sounds. More detailed scripts and resources can be found within the main VPW Example table.\r\n\r\nThis table includes a playfield image that shows a standard Stern lower third layout. \r\n\r\nCopy and paste the walls, primitives, ramps, and targets on the left side of the table as needed.\r\n\r\n*NOTE!* You must include all new rubber posts in the dPosts collection, and all new rubber sleeves in the dSleeves collection. Also, include the other walls in their respective Fleep collections (Rubbers, Metals, Walls, etc) if you want their mechanical sound effects to work.",
   "rules": "",
-  "date_saved": "Tue Dec 15 07:14:34 2026",
-  "save_rev": 167,
+  "date_saved": "Fri Jan  1 21:13:00 2027",
+  "save_rev": 172,
   "parts": [
     "Rubbers_Layer",
     "Main",
@@ -192,7 +192,6 @@
     "Flippers",
     "Ramps",
     "RubberPost005",
-    "ScoreText",
     "RubberBandWall003",
     "RubberBandWall",
     "RubberPost_rightsling",
@@ -258,11 +257,11 @@
     "RubberPeg004",
     "RubberBandWall002",
     "RubberSleeve001",
-    "RampTrigger2",
     "RampTrigger1",
     "RampRoll",
     "Ramp001",
-    "Wall001"
+    "Wall001",
+    "RampTrigger2"
   ],
   "collections": [
     "GI",

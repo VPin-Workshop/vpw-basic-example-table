@@ -1,8 +1,8 @@
 {
   "$type": "image",
   "import_path": "Playfield.webp",
-  "width": 1843,
-  "height": 4096,
+  "width": 1844,
+  "height": 4100,
   "alpha_test": -1.0,
   "opaque": true
 }
